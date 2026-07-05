@@ -586,15 +586,6 @@ footer{
     .contact-form button{
         width:100%;
     }
-    .socials{
-        display: flex;
-        flex-direction: row;
-    }
-    footer{
-        height: 16px;
-    }
-   
-    
     
 
 }
